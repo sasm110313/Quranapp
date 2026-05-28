@@ -1,0 +1,6 @@
+{
+  "name": "Quran Quest",
+  "description": "یک بازی جذاب و انگیزشی برای حفظ جزء اول قرآن کریم مخصوص نوجوانان نسل زد با سیستم پاداش‌دهی، چالش‌های روزانه و لیدربرد رقابتی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
